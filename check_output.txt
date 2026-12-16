@@ -1,0 +1,62 @@
+Original hashes OK, two Z supports of weight 40, zero syndromes, rank 305 -> 306.
+X tags [157, 172] free nullities [(0, 55), (3, 59), (6, 19), (9, 7)]
+Z tags [103, 108] free nullities [(0, 51), (3, 62), (6, 25), (9, 2)]
+counts [((1,), 1116), ((8,), 2860), ((9,), 1430), ((10, 0), 16800), ((10, 1), 21840), ((10, 2), 34944), ((10, 3), 8008), ((11, 0), 13720), ((11, 1), 4480), ((12,), 364), ((13,), 140)]
+stored h [(4, 3), (5, 24), (6, 23), (7, 17), (8, 15), (9, 21), (10, 6), (11, 14), (12, 17)]
+max load 80
+Extra quadruples 594
+quadruples 2127 [(15, 113), (16, 27)]
+quadruples 5467 [(37, 3), (38, 34), (39, 67), (40, 29), (41, 4), (42, 2), (43, 1)]
+size 5 profiles 2225
+size 6 profiles 1844
+size 7 profiles 1177
+size 8 profiles 609
+size 9 profiles 265
+size 10 profiles 97
+size 11 profiles 30
+size 12 profiles 7
+size 13 profiles 1
+s=12: covered high triples 80080
+s=13: occupied sets 140
+s,h 10 5 validated 1441440 cases (empty query requirement covers all lows)
+s,h 10 6 validated 4804800 cases (empty query requirement covers all lows)
+s,h 10 7 validated 24024 cases (empty query requirement covers all lows)
+s,h 10 8 validated 11440 cases (empty query requirement covers all lows)
+s,h 10 9 validated 1430 cases (empty query requirement covers all lows)
+s,h 11 5 validated 1681680 cases (empty query requirement covers all lows)
+s,h 11 6 validated 336336 cases (empty query requirement covers all lows)
+Rejected 4 invalid witness tests, 5 damaged edge fields and dependent tags.
+Rejected damaged size-12 and missing size-13 schedules.
+first X s inserts probes matches completions boundary40
+5 0 37324560 3 3 0
+6 37324560 8495760 10921 21645 0
+7 0 13713598080 2612155 7916888 0
+8 9813847680 8052670080 103633367 383019131 0
+9 567665280 145507380480 409403106 1507991240 0
+total 10418837520 167319468960 515659552 1898948907 0
+first Z s inserts probes matches completions boundary40
+5 0 37324560 0 0 0
+6 37324560 8495760 1118 4443 0
+7 0 13713598080 393193 1922511 0
+8 9813847680 8052670080 23285378 120593134 51
+9 567665280 145507380480 124579201 555810274 29
+total 10418837520 167319468960 148258890 678330362 80
+last X s inserts probes matches completions boundary40
+10 29447383680 172454054400 184091517 664077345 0
+11 34974720000 162012856320 909983516 3160421034 0
+12 1932263424 1932263424 111371 396439 0
+13 743178240 35672555520 696297 3745588 0
+total 67097545344 372071729664 1094882701 3828640406 0
+last Z s inserts probes matches completions boundary40
+10 29447383680 172454054400 56981345 279444894 0
+11 34974720000 162012856320 261325917 1420677285 0
+12 1932263424 1932263424 117251 457318 0
+13 743178240 35672555520 878361 4262168 0
+total 67097545344 372071729664 319302874 1704841665 0
+twelve X s inserts probes matches completions boundary40
+12 11291000832 29021110272 46748264 212170479 0
+total 11291000832 29021110272 46748264 212170479 0
+twelve Z s inserts probes matches completions boundary40
+12 11291000832 29021110272 35600090 142244271 0
+total 11291000832 29021110272 35600090 142244271 0
+Rejected 30 damaged log cases. Structural audit only: replay.py recomputes exclusion.

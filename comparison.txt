@@ -1,0 +1,13 @@
+Exact frozen files, GH-146, search inputs and schedules agree.
+All six compiled source texts reproduced exactly.
+Original hashes OK, two Z supports of weight 40, zero syndromes, rank 305 -> 306.
+X tags [157, 172] free nullities [(0, 55), (3, 59), (6, 19), (9, 7)]
+Z tags [103, 108] free nullities [(0, 51), (3, 62), (6, 25), (9, 2)]
+first X primary 700 alternate 700 matched
+last X primary 560 alternate 560 matched
+twelve X primary 140 alternate 140 matched
+X total primary completions 5939759792 boundary 0 rows matched 1400
+first Z primary 700 alternate 700 matched
+last Z primary 560 alternate 560 matched
+twelve Z primary 140 alternate 140 matched
+Z total primary completions 2525416298 boundary 80 rows matched 1400

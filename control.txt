@@ -1,0 +1,32 @@
+Original hashes OK, two Z supports of weight 40, zero syndromes, rank 305 -> 306.
+X tags [157, 172] free nullities [(0, 55), (3, 59), (6, 19), (9, 7)]
+Z tags [103, 108] free nullities [(0, 51), (3, 62), (6, 25), (9, 2)]
+counts [((1,), 1116), ((8,), 2860), ((9,), 1430), ((10, 0), 16800), ((10, 1), 21840), ((10, 2), 34944), ((10, 3), 8008), ((11, 0), 13720), ((11, 1), 4480), ((12,), 364), ((13,), 140)]
+stored h [(4, 3), (5, 24), (6, 23), (7, 17), (8, 15), (9, 21), (10, 6), (11, 14), (12, 17)]
+max load 80
+Extra quadruples 594
+quadruples 2127 [(15, 113), (16, 27)]
+quadruples 5467 [(37, 3), (38, 34), (39, 67), (40, 29), (41, 4), (42, 2), (43, 1)]
+size 5 profiles 2225
+size 6 profiles 1844
+size 7 profiles 1177
+size 8 profiles 609
+size 9 profiles 265
+size 10 profiles 97
+size 11 profiles 30
+size 12 profiles 7
+size 13 profiles 1
+s=12: covered high triples 80080
+s=13: occupied sets 140
+s,h 10 5 validated 1441440 cases (empty query requirement covers all lows)
+s,h 10 6 validated 4804800 cases (empty query requirement covers all lows)
+s,h 10 7 validated 24024 cases (empty query requirement covers all lows)
+s,h 10 8 validated 11440 cases (empty query requirement covers all lows)
+s,h 10 9 validated 1430 cases (empty query requirement covers all lows)
+s,h 11 5 validated 1681680 cases (empty query requirement covers all lows)
+s,h 11 6 validated 336336 cases (empty query requirement covers all lows)
+HIT 40 F 1121 s 8: 0 423 526 36 442 530 561 592 37 84 220 236 355 490 546 593 71 207 327 342 463 580 55 221 253 309 492 564 286 390 478 17 49 424 510 206 270 310 357 476
+Weight 40 Z support verified; translates of GH-146 giving this support: []
+HIT 40 F 1553 s 9: 158 245 290 526 587 82 176 279 426 458 474 103 222 254 565 579 168 311 389 463 566 281 307 371 490 276 380 485 328 390 405 225 287 406 494 186 211 242 304 584
+Weight 40 Z support verified; translates of GH-146 giving this support: [8]
+Both positive controls passed.
